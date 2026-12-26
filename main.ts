@@ -1,5 +1,5 @@
 // One-Line Recipe for the Perfect Bowl of Ramen (make.fun, program/v1)
-// Writes exactly one judged line (195 chars) to /output/entry.txt and stdout.
+// Writes exactly one judged line to /output/entry.txt and stdout.
 import { mkdirSync, writeFileSync } from 'node:fs';
 
 const line =
